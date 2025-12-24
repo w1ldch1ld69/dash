@@ -1,0 +1,103 @@
+exit
+ls
+ls
+cd
+cd Documents
+set var=14
+var=14
+echo $var
+clear
+extern
+set
+set var=13
+ls
+set
+ls
+cd ..
+ls
+cd CasinoTree
+ls
+echo 123 > test.txt
+clear
+ls
+var=14
+f=goyda
+set
+set
+set
+set
+set
+set var=14
+clear
+echo $var
+clear
+exit
+set var=14
+echo $var
+ls
+cd ..
+exit
+exit
+exit
+exit
+exit
+exit
+exit
+exit
+exit
+ls
+cd ..
+ls
+clear
+exit
+ls
+cd ..
+ls
+exit
+ls
+cd ..
+ls
+clear
+exit
+exit
+ls -l | grep "txt"
+clear
+=value
+clear
+cd /tmp
+cd ..
+ls
+cd usr
+ls
+cd ..
+cd home
+ls
+cd w1ldch1ld
+ls
+cd Documents
+cd dash
+ls
+echo "Hello" > test.txt
+ls -la /home/user
+ls -la /home/wildch1ld
+ls -la /home
+clear
+sleep 5
+sleep 30 &
+kill 8158
+jobs
+cat file.txt | grep "search" | wc -l
+cat test.txt | grep "search" | wc -l
+clear
+false && echo "loh"
+true && echo "loh"
+clear
+sleep 30 &
+jobs
+clear
+jobs
+clear
+history
+clear
+exit
+exit
